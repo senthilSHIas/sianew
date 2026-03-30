@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140.568" height="49.798" viewBox="0 0 140.568 49.798">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.345" y1="0.075" x2="0.704" y2="1.059" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#84fab0"/>
+      <stop offset="1" stop-color="#8fd3f4"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="-2.535" y1="0.5" x2="3.535" y2="0.5" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="main_logo" data-name="main logo" transform="translate(-108.027 -181.38)">
+    <g id="Group_845" data-name="Group 845" transform="translate(108.027 181.38)">
+      <rect id="Rectangle_17812" data-name="Rectangle 17812" width="5.982" height="40.578" rx="2.991" transform="translate(17.861 9.211) rotate(0.082)" fill="url(#linear-gradient)"/>
+      <circle id="Ellipse_1" data-name="Ellipse 1" cx="2.991" cy="2.991" r="2.991" transform="translate(17.87)" fill="#84fab0"/>
+      <rect id="Rectangle_17813" data-name="Rectangle 17813" width="5.982" height="40.578" rx="2.991" transform="translate(17.861 9.211) rotate(0.082)" fill="none"/>
+      <rect id="Rectangle_17814" data-name="Rectangle 17814" width="5.982" height="40.578" rx="2.991" transform="translate(38.127 21.978) rotate(61.261)" fill="url(#linear-gradient-2)"/>
+      <rect id="Rectangle_17815" data-name="Rectangle 17815" width="5.982" height="40.578" rx="2.991" transform="translate(35.58 10.172) rotate(61.261)" fill="url(#linear-gradient-2)"/>
+      <path id="Path_1234" data-name="Path 1234" d="M177.946,229.907l-.116.04v.022Z" transform="translate(-153.997 -213.338)" opacity="0.07"/>
+      <path id="Path_1235" data-name="Path 1235" d="M178.394,267.787l-.62.215v.117Z" transform="translate(-153.96 -238.285)" opacity="0.07"/>
+      <path id="Path_1236" data-name="Path 1236" d="M166.283,230.025,160.3,232.1l0,1.148,5.986-3.2Z" transform="translate(-142.45 -213.416)" opacity="0.07"/>
+      <path id="Path_1237" data-name="Path 1237" d="M166.283,230.025,160.3,232.1l0,1.148,5.986-3.2Z" transform="translate(-142.45 -213.416)" opacity="0.5"/>
+      <path id="Path_1238" data-name="Path 1238" d="M166.227,268.417l-5.985,2.078,0,1.243,5.986-3.2Z" transform="translate(-142.414 -238.7)" opacity="0.07"/>
+      <path id="Path_1239" data-name="Path 1239" d="M166.227,268.417l-5.985,2.078,0,1.243,5.986-3.2Z" transform="translate(-142.414 -238.7)" opacity="0.5"/>
+    </g>
+    <text id="I_Eleven" data-name="I Eleven" transform="translate(161.596 213.934)" fill="#fff" font-size="24" font-family="ClashDisplay-Medium, Clash Display" font-weight="500"><tspan x="0" y="0">I Eleven</tspan></text>
+  </g>
+</svg>

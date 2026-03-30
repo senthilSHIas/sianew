@@ -1,0 +1,42 @@
+
+    @media only screen and (max-width:500px){
+    .sectiontitle{
+      font-size:18px !important;
+      line-height:32px !important;
+    }
+    .sectionsubtitle{
+      font-size:16px !important;
+      line-height:30px !important;
+    }
+  }
+    .sectiontitle{
+      font-family:Switzer-Bold;
+      font-size:28px;
+      line-height:48px;
+      letter-spacing:0px;
+    }
+    .sectionsubtitle{
+      font-size:21px;
+      line-height:36px;
+      letter-spacing:0px;
+    }
+    .aboutbox1{
+      background: #F4F6F8 0% 0% no-repeat padding-box;
+      opacity: 1;
+    }
+    .img{
+      transition: transform .4s ease-out;
+    }
+    .img:hover{
+      transform: translateX(25px);
+      transition-duration: .5s;
+    }
+    @media only screen and (min-width:1200px) and (max-width:1399px){
+      
+      .sectionsubtitle{
+        font-size: 18px;
+      }
+      }
+      .star{
+        color: #DB1B0D;
+      }

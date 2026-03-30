@@ -1,0 +1,11 @@
+<svg id="centers" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <path id="Path_3531" data-name="Path 3531" d="M0,0H48V48H0Z" fill="none"/>
+  <path id="Path_3532" data-name="Path 3532" d="M3,21H39" transform="translate(3 21)" fill="none" stroke="#141c26" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <path id="Path_3533" data-name="Path 3533" d="M9,8h2" transform="translate(9 8)" fill="none" stroke="#141c26" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <path id="Path_3534" data-name="Path 3534" d="M9,12h2" transform="translate(9 12)" fill="none" stroke="#141c26" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <path id="Path_3535" data-name="Path 3535" d="M9,16h2" transform="translate(9 16)" fill="none" stroke="#141c26" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <path id="Path_3536" data-name="Path 3536" d="M14,8h2" transform="translate(14 8)" fill="none" stroke="#141c26" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <path id="Path_3537" data-name="Path 3537" d="M14,12h2" transform="translate(14 12)" fill="none" stroke="#141c26" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <path id="Path_3538" data-name="Path 3538" d="M14,16h2" transform="translate(14 16)" fill="none" stroke="#141c26" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <path id="Path_3539" data-name="Path 3539" d="M5,39V7A4,4,0,0,1,9,3H29a4,4,0,0,1,4,4V39" transform="translate(5 3)" fill="none" stroke="#141c26" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</svg>

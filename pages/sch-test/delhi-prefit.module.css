@@ -1,0 +1,460 @@
+.pagemaintitle {
+    font-family: Switzer-Bold;
+    font-size: 28px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    padding: 10px;
+  }
+
+  .contactbox{
+    background-color: #fff;
+  }
+
+  .head{
+    font-size: 22px;
+      font-weight: 100;
+      font-family:Switzer-Bold;
+    
+  }
+
+  .addbox span{
+      color: #db1b0d;
+      font-size: 16px;
+      font-weight: 100;
+      font-family:Switzer-Bold;
+  }
+
+  .addbox p{
+    line-height:28px;
+    letter-spacing:0;
+    font-size: 16px;
+ 
+}
+
+
+
+.dot{
+  font-family: Switzer-Bold;
+  color: #DB1B0D;
+  font-size: 22px;
+  vertical-align: -webkit-baseline-middle !important;
+  vertical-align: -moz-middle-with-baseline !important;
+  line-height: 6px;
+}
+.contactheader{
+  font-size: 26px;
+  font-family: Switzer-Bold;
+  letter-spacing: 0;
+  line-height: 48px;
+  color: #131212;
+}
+
+.checkboxcontent{
+  font-size: 16px;
+  font-family: Switzer-Medium;
+  letter-spacing: 0;
+  line-height: 24px;
+  text-align: justify;
+  color: #131212;
+}
+
+.tesfee1{
+  font-size: 16px;
+  font-family: Switzer-Bold;
+  letter-spacing: 0;
+  line-height: 48px;
+  color: #131212;
+}
+
+.tesfee{
+  font-size: 22px;
+  font-family: Switzer-Bold;
+  letter-spacing: 0;
+  line-height: 48px;
+  color: #db1b0d;
+}
+
+.contactheader1{
+  font-size: 22px;
+  font-family: Switzer-Bold;
+  letter-spacing: 0;
+  line-height: 48px;
+  color: #131212;
+}
+.newstd{
+  font-size: 22px;
+  font-family: Switzer-Bold;
+  text-align: left;
+  letter-spacing: 0;
+  line-height: 24px;
+  color: #131212;
+}
+
+.aboutheading1{
+  font-size: 21px;
+  font-family: Switzer-Bold;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 36px;
+  color:#131212;
+}
+
+.aboutheading3{
+  font-size: 18px;
+  font-family: Switzer-Bold;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 36px;
+  color:#131212;
+  
+}
+
+.aboutheading2{
+  font-size: 21px;
+  font-family: Switzer-Medium;
+   text-align: center;
+  letter-spacing: 0;
+  line-height: 36px;
+  color:#131212;
+}
+
+.paybill1{
+  font-size: 16px;
+  font-family: Switzer-Medium;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  color: #DB1B0D;
+  text-decoration: 1px solid underline !important;
+  padding-bottom:15px;
+
+}
+  .paybill:hover{
+  color: black !important;
+}
+
+
+.Feature{
+  font-family:Switzer-Bold;
+  font-size:25px;
+  line-height:48px;
+  letter-spacing:0px;
+  color:#001e62;
+  }
+
+  .ulliclass{
+      padding-left: 11px;
+    }
+    
+    .ulclass {
+     
+      list-style: none;
+      line-height: 25px;
+     
+    }
+    .ullispan{
+      top: -5px;
+      position: relative;
+    }
+
+    .ulclass li::before {
+      content: "*";
+      color:#DB1B0D;
+      font-size:32px;
+      vertical-align: top;
+      font-family: Switzer-Bold;
+      margin-left: -13px;
+    }
+
+    .facultyborder1{
+      background: #f4f6f8;
+      box-shadow: 5px 5px 15px rgba(0, 0, 0, .2);      
+    }
+  
+    .facultyborder2{
+      background: rgb(226, 246, 255);
+    }
+    
+  .dayValue 
+  {
+      font-size: 35px !important;
+      color:red;
+      
+  }
+  .paybill1::before {
+    content:url('../../assets/images/header/modalnew.png');
+   
+    padding-right: 8px;
+   
+  }
+    
+  .dayValue1 
+  {
+      font-size: 22px !important;
+      color:rgb(12, 11, 11);
+
+      
+  }
+.dayValue1 a
+{
+  text-decoration: underline !important;
+}
+  .handicon{
+    box-sizing: content-box;
+    position: absolute;
+  
+    }
+
+    
+  
+  @media only screen and (max-width:500px){
+    .sectionsubtitle{
+      font-size:16px !important;
+      line-height:30px !important;
+      }
+    .pagemaintitle {
+      font-size: 20px;
+      line-height: 30px;
+    }
+    .redunderline {
+      font-size: 13px;
+    }
+    .tableheading {
+      font-size: 13px !important;
+      line-height: 18px !important;
+    }
+    .tablepara {
+      font-size: 13px !important;
+      line-height: 20px !important;
+    }
+    .normalbutton {
+      font-size: 13px;
+    }
+    .paybutton {
+      font-size: 13px;
+      width: 120px;
+      height: 35px;
+    }
+    .freebutton {
+      font-size: 13px;
+      width: 120px;
+      height: 35px;
+      margin: 8px 131px;
+    }
+    .tabletitle{
+      font-size: 13px !important;
+  }
+  
+    .paybill{
+        font-size: 13px !important;
+        line-height:18px !important;
+      }
+      .sectiontitle{
+        font-size:18px !important;
+        line-height:32px !important;
+        }
+        .acheiverrank{
+          font-size:13px !important;
+          line-height:24px !important;
+          }
+          .acheiverranks{
+            font-size:13px !important;
+            line-height:24px !important;
+            }
+            .acheiverranks1{
+              font-size:16px !important;
+              line-height:24px !important;
+              }
+              .regclose{
+                font-size:16px !important;
+                line-height:24px !important;
+                }
+  }
+  .acheiverrank{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    }
+    .acheiverranks{
+      font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    font-family: Switzer-Bold;
+    color: #141C26 !important;
+    }
+    .acheiverranks1{
+      font-size:21px;
+    line-height:30px;
+    letter-spacing:0;
+    font-family: Switzer-Bold;
+    color: #FFFFFF !important;
+    }
+  
+  .redunderline {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    color: #db1b0d;
+  }
+  .redunderlinealink {
+    color: #db1b0d;
+    text-decoration: underline !important;
+  }
+  .redunderlinealink:hover {
+    color: black;
+  }
+  .redunderline:hover {
+    color: black;
+  }
+  
+  .tablescroll {
+    overflow-x: auto !important;
+    display: block !important;
+  }
+  .table {
+    background-color: #818c98 !important;
+  }
+  
+  .tableheading {
+    font-size: 16px;
+    font-family: Switzer-Bold;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: 32px;
+    color: #ffffff;
+  }
+  .tabvalue {
+    font-size: 18px;
+    font-family: Switzer-Medium !important;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: 24px;
+    color: #141c26;
+  }
+  .tablepara {
+    font-size: 16px;
+    font-family: Switzer-Medium !important;
+    text-align: left;
+    letter-spacing: 0;
+    line-height: 24px;
+    color: #141c26;
+    white-space: nowrap;
+  }
+
+  .freebutton{
+    height: 38px;
+    width: 110px;
+    color: #fff;
+    border: none;
+    background: #db1b0d;
+    border-radius: 5px;
+    font-size: 16px;
+    box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+    transition: box-shadow 0.3s ease;
+    display: block;
+    margin: 10px auto;
+  }
+
+  .paybutton{
+    height: 38px;
+    width: 110px;
+    color: #fff;
+    border: none;
+    background: #db1b0d;
+    border-radius: 5px;
+    font-size: 16px;
+    box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+    transition: box-shadow 0.3s ease;
+     display: block;
+    margin: 3px auto;
+  }
+.muted-placeholder::placeholder {
+  color: #6c757d;
+  
+}
+
+  .normalbutton {
+    height: 42px;
+    width: 143px;
+    color: #fff;
+    border: none;
+    background: #db1b0d;
+    border-radius: 5px;
+    font-size: 16px;
+    box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+    transition: box-shadow 0.3s ease;
+    align-items: center;
+  }
+  .normalbutton:hover,
+  .normalbutton:focus {
+    box-shadow: inset 0 -3.25em 0 0 rgb(174, 21, 10);
+  }
+  .tabletitle{
+      font-size: 16px;
+      font-family: Switzer-Medium !important;
+      letter-spacing: 0;
+      line-height: 24px;
+      color:white;
+      text-align: center;
+  }
+  .paybill{
+    font-size: 16px;
+    font-family: Switzer-Medium;
+    text-align: left;
+    letter-spacing: 0;
+    line-height: 24px;
+    color: #DB1B0D;
+    text-decoration: 1px solid underline !important;
+    white-space: nowrap;
+  }
+  
+  .paybill:hover{
+    color: black !important;
+  }
+  #bgimage{
+    background-image: url(../../assets/images/upsc/bg.png);
+  }
+  .pageborder{
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border: 1px solid #D9DFE6;
+    opacity: 1;
+  }
+  .sectiontitle{
+    font-family:Switzer-Bold;
+    font-size:24px;
+    line-height:48px;
+    letter-spacing:0px;
+    }
+    .scheduletitle{
+    font-family:Switzer-Bold;
+    font-size:20px;
+    line-height:48px;
+    letter-spacing:0px;
+    }
+    .facultyborder4{
+      background: #D9DFE6;
+    }
+    .classacheiverrank{
+      font-size: 15px;
+      text-align: left;
+      font-family: Switzer-Medium;
+      line-height: 32px;
+      color: #141C26;
+    }
+    .sectionsubtitle{
+      font-size:21px;
+      line-height:36px;
+      letter-spacing:0px;
+      }
+      .regclose{
+        font-size:18px;
+      line-height:30px;
+      letter-spacing:0;
+      font-family: Switzer-Bold;
+      color: #0d5ab9 !important;
+      text-align: center !important;
+      }
+      .bgregclose{
+        background-color: #f8fafc;
+        padding: 10px; 
+      }

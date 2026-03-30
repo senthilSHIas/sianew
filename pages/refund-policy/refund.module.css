@@ -1,0 +1,53 @@
+.pagemaintitle{
+    font-family: Switzer-Bold;
+    font-size:32px;
+    line-height:48px;
+    letter-spacing:0px;
+}
+
+.acheivername{
+    font-size:28px;
+    line-height:42px;
+    letter-spacing:0;
+    font-family:Switzer-Bold;
+}
+.acheivername1{
+    font-size:18px;
+    line-height:42px;
+    letter-spacing:0;
+    font-family:Switzer-Bold;
+}
+.acheiverrank{
+    font-size:16px;
+    line-height:28px;
+    letter-spacing:0;
+    font-family:Switzer-Medium; 
+}
+
+@media only screen and (max-width:500px){
+.pagemaintitle{
+font-size:20px;
+line-height:30px;
+}
+.acheivername{
+    font-size:16px !important;
+    line-height:24px !important;
+}
+.acheivername1{
+    font-size:14px !important;
+    line-height:24px !important;
+}
+.acheiverrank{
+    font-size:13px;
+    line-height:24px;
+    
+}
+}
+
+.acheiver{
+    font-size:18px;
+    line-height:28px;
+    letter-spacing:0;
+    font-family:Switzer-Bold; 
+    color: red;
+}

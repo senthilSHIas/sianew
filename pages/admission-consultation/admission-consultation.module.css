@@ -1,0 +1,250 @@
+.pagemaintitle {
+  font-family: Switzer-Bold;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 0px;
+}
+@media only screen and (max-width: 500px) {
+  .pagemaintitle {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}
+.acheivername {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0;
+  font-family: Switzer-Bold;
+}
+@media only screen and (max-width: 500px) {
+  .acheivername {
+    font-size: 13px !important;
+    line-height: 24px !important;
+  }
+}
+.acheiverrank {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0;
+}
+@media only screen and (max-width: 500px) {
+  .acheiverrank {
+    font-size: 13px !important;
+    line-height: 24px !important;
+  }
+}
+.checkboxcontent {
+  font-size: 13px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+@media only screen and (max-width: 500px) {
+  .checkboxcontent {
+    font-size: 11px;
+  }
+}
+#invalidCheck2:checked {
+  background-color: #db1b0d !important;
+  border: #fff !important;
+}
+/* normal button */
+.normalbutton {
+  height: 42px;
+  width: 143px;
+  color: #fff;
+  border: none;
+  background: #db1b0d;
+  border-radius: 5px;
+  font-size: 16px;
+  box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+  transition: box-shadow 0.3s ease;
+}
+@media only screen and (max-width: 500px) {
+  .normalbutton {
+    font-size: 13px;
+  }
+}
+
+.normalbutton:hover,
+.normalbutton:focus {
+  box-shadow: inset 0 -3.25em 0 0 rgb(174, 21, 10);
+}
+.redunderline {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  color: #db1b0d;
+  text-decoration: underline;
+}
+@media only screen and (max-width: 500px) {
+  .redunderline {
+    font-size: 13px;
+  }
+}
+.redunderlinealink {
+  color: #db1b0d;
+}
+.redunderlinealink:hover {
+  color: #db1b0d;
+}
+.numberbold {
+  text-decoration: none;
+  color: #141c26;
+}
+.numberbold:hover {
+  color: #141c26;
+}
+
+#consultnormal1 {
+  background: url("../../assets/images/free-consult/blue.svg");
+  background-size: cover;
+  background-position: center;
+}
+#consultnormal2 {
+  background: url("../../assets/images/free-consult/yellow.svg");
+  background-size: cover;
+  background-position: center;
+}
+#consultnormal3 {
+  background: url("../../assets/images/free-consult/green.svg");
+  background-size: cover;
+  background-position: center;
+}
+.consulthover {
+  display: none;
+  background: #f4f6f8;
+}
+.consultnormal {
+  animation: Animation ease-out 0.7s;
+}
+.consult:hover .consulthover {
+  display: block;
+  animation: Animation ease-out 0.7s;
+}
+.consult:hover .consultnormal {
+  display: none;
+  animation: Animation ease-out 0.7s;
+}
+@media only screen and (min-width: 768px) {
+  .borderfromtabview {
+    width: 90%;
+  }
+}
+@keyframes Animation {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.captcha div div {
+  width: auto !important;
+  height: auto !important;
+}
+@media screen and (max-width: 349px) {
+  .captcha {
+    transform: scale(0.98);
+    transform-origin: 0 0;
+  }
+}
+.formstar {
+  color: #db1b0d !important;
+}
+
+@media only screen and (max-width: 500px) {
+  .pagemaintitle {
+    font-size: 20px;
+    line-height: 30px;
+  }
+  .sectionsubtitle {
+    font-size: 16px !important;
+    line-height: 30px !important;
+  }
+  .acheiverrank {
+    font-size: 13px !important;
+    line-height: 24px !important;
+  }
+  #acheiverrankspecial {
+    line-height: 24px !important;
+  }
+  .sectionredtitle {
+    font-size: 18px !important;
+  }
+  .sectiontitle {
+    font-size: 18px !important;
+    line-height: 32px !important;
+  }
+  .aboutparagraph1 {
+    font-size: 13px !important;
+  }
+  .acheivername {
+    font-size: 13px !important;
+    line-height: 24px !important;
+  }
+  #acheivernamespecial {
+    line-height: 24px !important;
+  }
+  .agecontent {
+    font-size: 13px !important;
+    line-height: 24px !important;
+  }
+}
+
+.sectiontitle {
+  font-family: Switzer-Bold;
+  font-size: 28px;
+  line-height: 48px;
+  letter-spacing: 0px;
+}
+
+.ulliclass {
+  padding-left: 11px;
+}
+
+.ulclass {
+  list-style: none;
+}
+.ullispan {
+  top: -5px;
+  position: relative;
+}
+@media only screen and (min-width: 577px) {
+  .ullispan {
+    top: -6px;
+    left: 10px;
+    right: 10px;
+  }
+}
+@media only screen and (max-width: 576px) {
+  .ulclass li::before {
+    position: relative;
+    right: 4px !important;
+  }
+}
+
+.ulclass li::before {
+  content: "*";
+  color: #db1b0d;
+  font-size: 32px;
+  vertical-align: top;
+  font-family: Switzer-Bold;
+  margin-left: -13px;
+}
+
+@media only screen and (max-width: 500px) {
+  .aboutheading1 {
+    font-size: 18px !important;
+  }
+  .aboutparagraph1 {
+    font-size: 13px !important;
+  }
+}
+.aboutheading1 {
+  font-size: 21px;
+  font-family: Switzer-Medium;
+  text-align: left;
+  letter-spacing: 0;
+  line-height: 36px;
+  color: #141c26;
+}

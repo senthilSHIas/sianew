@@ -1,0 +1,5 @@
+<svg id="video_icon" data-name="video icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <path id="Path_3072" data-name="Path 3072" d="M0,0H48V48H0Z" fill="none"/>
+  <path id="Path_3073" data-name="Path 3073" d="M17.011,12.77V23.026L24.989,30V6Z" transform="translate(17.011 6)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <path id="Path_3074" data-name="Path 3074" d="M4.774,6h20.16C27.87,6,31,8.406,31,11.606V28a1.982,1.982,0,0,1-1.95,2H8.3C4.97,30,3,27,3,24L3.02,8a1.764,1.764,0,0,1,.416-1.42A1.682,1.682,0,0,1,4.776,6Z" transform="translate(3 6)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</svg>

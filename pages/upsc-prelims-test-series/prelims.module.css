@@ -1,0 +1,247 @@
+@media only screen and (min-width:1200px){
+    .whyboxboxheight{
+        height:255px;
+    }
+}
+@media only screen and (min-width:992px) and (max-width:1199px){
+    .whyboxboxheight{
+        height:300px;
+    }
+}
+@media only screen and (min-width:768px) and (max-width:991px){
+    .whyboxboxheight{
+        height:275px;
+    }
+}
+.pagemaintitle{
+    font-family:Switzer-Bold;
+    font-size:32px;
+    line-height:48px;
+    letter-spacing:0px;
+}
+.classesborder{
+    border: 1px solid #D9DFE6;
+    opacity:1;
+}
+.redunderline{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0px;
+    color:#DB1B0D;
+}
+.acheivername{
+    font-size:18px;
+    line-height:24px;
+    letter-spacing:0;
+    font-family:Switzer-Bold;
+}
+.acheiverrank{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    font-family:Switzer-Medium; 
+}
+#directionline{
+    text-decoration:underline;
+}
+@media only screen and (max-width:500px){
+.pagemaintitle{
+font-size:20px;
+line-height:30px;
+}
+.redunderline{
+    font-size:13px;
+}
+.acheivername{
+    font-size:13px !important;
+    line-height:24px !important;
+}
+.acheiverrank{
+    font-size:13px;
+    line-height:24px;
+    
+}
+
+}
+.normalbutton{
+    font-family:Switzer-Bold;
+    font-size:14px;
+    line-height:24px;
+    background: #F0DE36 0% 0% no-repeat padding-box;
+    border-radius: 4px;
+    opacity: 1;
+    border-color: #F0DE36;
+}
+
+
+.roadmaphead p{
+    text-align: justify;
+  }
+  
+  .roadmapContainer {
+      width: 100%;
+      max-width: 1200px;
+      margin: 20px;
+      padding: 50px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    
+    /* Roadmap steps container */
+    .roadmap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+    }
+    
+    /* Each step */
+    .roadmapStart {
+      position: relative;
+      width: 100%;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 10px;
+  
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+  
+    .roadmapStart p {
+      font-size: 1em;
+      color: #555;
+      text-align: justify;
+      line-height: 28px;
+    }
+  
+    .roadmapStep {
+      position: relative;
+      width: 49%;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 10px;
+      border: 2px solid #6c757d6b;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+  
+    .roadmapStep3{
+      position: relative;
+      width: 49%;
+      height: 320px;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 10px;
+      border: 2px solid #6c757d6b;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+   
+    
+    /* Number circle for each step */
+    .stepNumber {
+      display: inline-block;
+      background-image: url("../../assets/images/about/results.png");
+      font-size: 1.5em;
+      width: 58px;
+      height: 58px;
+      margin-bottom: 15px;
+    }
+    
+    /* Step titles styling */
+    .roadmapStep h2 {
+      color: #db0700;
+      font-size: 1.2em;
+      margin-bottom: 10px;
+    }
+  
+    .roadmapStep3 h2 {
+      color: #db0700;
+      font-size: 1.3em;
+      margin-bottom: 10px;
+    }
+    
+    /* Step description styling */
+    .roadmapStep p {
+      font-size: 1em;
+      color: #555;
+      text-align: justify;
+    }
+  
+    .roadmapStep3 p {
+      font-size: 1em;
+      color: #555;
+      text-align: justify;
+    }
+    
+    /* Connecting line between steps */
+    .roadmapLine {
+      height: 2px;
+      background-color: #343a4047;
+      width: 30%;
+    }
+    
+    /* Mobile responsiveness */
+    @media screen and (max-width: 768px) {
+      .roadmap {
+        flex-direction: column;
+        align-items: stretch;
+      }
+    
+      .roadmapStep {
+        width: 100%;
+        margin-bottom: 30px;
+      }
+  
+      .roadmapStep3 {
+        width: 100%;
+        margin-bottom: 30px;
+      }
+    
+      .roadmapLine {
+        width: 100%;
+        margin-bottom: 30px;
+      }
+    }
+  
+    #greybackground {
+      background: #F4F6F8 0% 0% no-repeat padding-box;
+      opacity: 1;
+    }
+
+    /* Lap responsiveness */
+
+    @media screen and (min-width: 768px) and (max-width: 991px) {
+
+        .roadmapStep {
+            position: relative;
+            width: 50%;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            border: 2px solid #6c757d6b;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+          }
+        
+          .roadmapStep3{
+            position: relative;
+            width: 50%;
+          
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            border: 2px solid #6c757d6b;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+          }
+
+    }

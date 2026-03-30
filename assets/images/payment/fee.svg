@@ -1,0 +1,6 @@
+<svg id="fee" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <path id="Path_765" data-name="Path 765" d="M0,0H16V16H0Z" fill="none"/>
+  <path id="Path_766" data-name="Path 766" d="M9,9,3,9A6,6,0,1,0,9,3,6,6,0,0,0,3,9" transform="translate(-1 -1)" fill="#db1b0d" stroke="#db1b0d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path id="Path_767" data-name="Path 767" d="M13,8H9.667a2,2,0,0,1,0,4H9l2,2" transform="translate(-3 -2.667)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <path id="Path_768" data-name="Path 768" d="M9,11h4" transform="translate(-3 -3.667)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+</svg>

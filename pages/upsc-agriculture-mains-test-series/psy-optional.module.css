@@ -1,0 +1,497 @@
+.pagemaintitle{
+    font-family:Switzer-Bold;
+    font-size:28px;
+    line-height:48px;
+    letter-spacing:0px;
+    }
+    .acheiverrank{
+      font-size:16px;
+      line-height:24px;
+      letter-spacing:0;
+    }
+    .acheiverrank1{
+      font-size:16px;
+      line-height:32px;
+      letter-spacing:0;
+    }
+    .acheiverrank2{
+    font-family: Switzer-Bold;
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0px;
+    }
+    .acheiverrank3{
+    font-family: Switzer-Bold;
+    font-size:16px;
+    line-height:21px;
+    letter-spacing:0px;
+    color: #DB1B0D;
+    }
+    .acheiverrank4{
+      font-size:16px;
+      line-height:24px;
+      letter-spacing:0px;
+      color: #FFFFFF;
+    }
+    .sectiontitle1{
+      font-family:Switzer-Bold;
+      font-size:28px;
+      line-height:42px;
+      letter-spacing:0px;
+    }
+
+    .mobhead{
+      font-family:Switzer-Medium !important;
+      font-size:18px;
+      line-height:12px;
+      letter-spacing:0px;
+      
+    }
+    
+    .gshad{
+      font-family:Switzer-Bold !important;
+      font-size:18px;
+      line-height:42px;
+      letter-spacing:0px;
+    }
+    .bgboxbg{
+      background-color: #DB1B0D;
+      color:#fff
+    }
+    .viewbutton {
+      font-size: 16px;
+      color: #db1b0d;
+      letter-spacing: 0px;
+      line-height: 24px;
+      border-radius: 5px;
+      background: none;
+      border: 1px solid #db1b0d;
+      
+      height: 42px;
+      box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+      transition: box-shadow 0.8s ease;
+    }
+    .viewbutton:hover,
+    .viewbutton:focus{
+      box-shadow: inset 18em 0 0 0 rgb(219, 27, 13);
+      color: #fff;
+    }
+    
+    .tableheading{
+      font-size: 16px;
+      font-family: Switzer-Bold;
+      text-align: left;
+      letter-spacing: 0;
+      /* line-height: 32px; */
+      color: #FFFFFF;
+    }
+      .tablepara{
+        font-size: 16px;
+        font-family: Switzer-Medium !important;
+        text-align: left;
+        letter-spacing: 0;
+        line-height: 24px;
+        color:#141C26;
+        white-space: nowrap;
+    }
+    .tablepara1{
+      font-size: 16px;
+      font-family: Switzer-Medium !important;
+      text-align: left;
+      letter-spacing: 0;
+      line-height: 24px;
+      color:#1909c9;
+      white-space: nowrap;
+    }
+    .normalbutton{
+    line-height:29px;
+    width:143px;
+    color:#fff;
+    border:none;
+    background:#DB1B0D;
+    border-radius:5px;
+    font-size:16px;
+    box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+    transition: box-shadow 0.3s ease;
+    }
+    .ansheet{
+      font-size: 16px;
+      font-family: Switzer-bold;
+      text-align: left;
+      letter-spacing: 0;
+      line-height: 50px;
+      color: #DB1B0D;
+      padding-top: 5px;
+      padding-bottom: 2px;
+      font-weight: 200;
+    
+    }
+    
+    .ansheet:hover{
+    color: black !important;
+    }
+    
+    .paybills{
+    font-size: 22px;
+      font-family: Switzer-Medium;
+      text-align: left;
+      letter-spacing: 0;
+      line-height: 24px;
+      color: #DB1B0D;
+      text-decoration: 1px solid underline !important;
+      white-space: nowrap;
+    }
+      .paybills:hover{
+      color: black !important;
+    }
+
+
+    
+    .paybill{
+      font-size: 16px;
+      font-family: Switzer-Medium;
+      text-align: left;
+      letter-spacing: 0;
+      line-height: 24px;
+      color: #DB1B0D;
+      text-decoration: 1px solid underline !important;
+      white-space: nowrap;
+    }
+      .paybill:hover{
+      color: black !important;
+    }
+    .tablescroll{
+      overflow-x: auto !important;
+      display: block !important;
+    }
+    @media only screen and (max-width:500px){
+    .pagemaintitle{
+      font-size:20px;
+      line-height:30px;
+    }
+    .normalbutton{
+    font-size:13px;
+    }
+
+    .normalbutton{
+      font-size:13px;
+      }
+    .sectiontitle1{
+    font-size:18px !important;
+    line-height:32px !important;
+    }
+    
+    
+    .acheiverrank{
+      font-size:13px !important;
+      line-height:24px !important;
+    }
+    .sectiontitle2{
+      font-size:18px !important;
+      line-height:32px !important;
+    }
+    .acheiverrank1{
+    font-size:13px !important;
+    line-height:24px !important;
+    }
+    .acheiverrank2{
+    font-size:13px !important;
+    line-height:18px !important;
+    }
+    .acheiverrank3{
+    font-size:13px !important;
+    line-height:18px !important;
+    }
+    .acheiverrank4{
+      font-size:13px !important;
+      line-height:18px !important;
+      }
+    .paybill{
+    font-size: 13px !important;
+    line-height:18px !important; 
+    }
+    .tablepara{
+      font-size: 13px !important;
+      line-height:20px !important;
+    }
+    .tablepara1{
+      font-size: 13px !important;
+      line-height:20px !important;
+    }
+    .tableheading{
+      font-size: 13px !important;
+      line-height:18px !important;
+    }
+    }
+    .sectiontitle2{
+      font-family:Switzer-Bold;
+      font-size:28px;
+      line-height:42px;
+      letter-spacing:0px;
+    }
+    @media only screen and (min-width:768px) and (max-width:991px){
+      .sectiontitle2{
+      font-size:24px !important;
+      line-height: 38px !important;
+    }
+    }
+    @media only screen and (min-width:1200px) and (max-width:1399px){
+      .sectiontitle2{
+      font-size:27px !important;
+    }
+    }
+        
+    
+    /* ---------------------------------------------------------------------------------------  */
+    .pagemaintitle{
+      font-family:Switzer-Bold;
+      font-size:28px;
+      line-height:48px;
+      letter-spacing:0px;
+    }
+    @media only screen and (max-width:500px){
+      .pagemaintitle{
+      font-size:20px;
+      line-height:30px;
+    }
+    }
+    .sectiontitle{
+      font-family:Switzer-Bold;
+      font-size:28px;
+      line-height:48px;
+      letter-spacing:0px;
+    }
+    @media only screen and (max-width:500px){
+    .sectiontitle{
+      font-size:18px !important;
+      line-height:32px !important;
+    }
+    }
+    .acheivername{
+      font-size:16px;
+      line-height:24px;
+      letter-spacing:0;
+      font-family:Switzer-Bold;
+    }
+    @media only screen and (max-width:500px){
+      .acheivername{
+        font-size:13px !important;
+        line-height:24px !important;
+      }
+      }
+    .acheiverrank{
+      font-size:16px;
+      line-height:24px;
+      letter-spacing:0;
+    }
+    @media only screen and (max-width:500px){
+      .acheiverrank{
+        font-size:13px !important;
+        line-height:24px !important;
+      }
+      }
+      .contactsubcontent {
+          font-family: Switzer-Medium;
+          letter-spacing: 0px;
+          color: #141C26;
+          opacity: 1;
+          font-size: 13px;
+      }
+      .mobilemaillinks {
+          text-decoration: none;
+          color: #141C26;
+      } 
+      .mobilemaillinks:hover {
+        text-decoration: none;
+        color: #141C26;
+    } 
+      .redunderline {
+          font-size: 16px !important;
+          line-height: 24px;
+          letter-spacing: 0px;
+          color: #DB1B0D;
+          text-decoration: underline !important;
+      }
+      .redunderline:hover {
+        color: black;
+        text-decoration: underline !important;
+    }
+        .checkboxcontent{
+          font-size:13px;
+          line-height:24px;
+          letter-spacing:0px;
+        }
+        @media only screen and (max-width:500px){
+          .checkboxcontent{
+            font-size:11px;
+          }
+        }
+        #invalidCheck2:checked {
+          background-color: #DB1B0D !important;
+          border: #fff !important;
+        }
+   
+    @media only screen and (max-width:500px){
+      .normalbutton{
+      font-size:13px;
+    }
+    }
+    .contactbox{
+      background:#fff;
+    }
+    @media only screen and (min-width:1400px){
+      .contactboxheight{
+          height:290px;
+      }
+    }
+    @media only screen and (min-width:1200px) and (max-width:1399px){
+      .contactboxheight{
+          height:310px;
+      }
+    }
+    @media only screen and (min-width:992px) and (max-width:1199px){
+      .contactboxheight{
+          height:350px;
+      }
+    }
+    @media only screen and (min-width:768px) and (max-width:991px){
+      .contactboxheight{
+          height:310px;
+      }
+    }
+    @media only screen and (min-width:1024px){
+      .imgboxbelow{
+          margin-bottom:-5px;
+      }
+    }
+    .captcha div div {
+    width: auto !important;
+    height: auto !important;
+    }
+    @media screen and (max-width: 349px){
+    .captcha{
+    transform: scale(0.98);
+    transform-origin: 0 0;
+    }
+    }
+    
+    .normalbutton2{
+      font-family: Switzer-Medium;
+      font-size: 10px;
+      /* line-height: 24px; */
+      height:52px;
+      width:295px;
+      color:#fff;
+      border:none;
+      background:#DB1B0D;
+      border-radius:5px;
+      font-size:16px;
+      box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+      transition: box-shadow 0.3s ease;
+    }
+    .normalbutton:hover,
+    .normalbutton:focus,
+    .normalbutton2:hover,
+    .normalbutton2:focus{
+      box-shadow: inset 0 -3.25em 0 0 rgb(174, 21, 10);
+    }
+    
+    .img{
+      transition: transform .4s ease-out;
+    }
+    .img:hover{
+      transform: translateX(25px);
+      transition-duration: .5s;
+    }
+    /* mobilebview */
+    .mbtableheading {
+      font-size: 13px;
+      font-family: Switzer-Bold;
+      text-align: left;
+      letter-spacing: 0;
+      /* line-height: 32px; */
+      color: #141c26;
+    }
+    
+    .classesborder{
+      border: 1px solid #D9DFE6;
+      opacity:1;
+  }
+ 
+  .acheivername1{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    
+    text-align: left;
+    font-family:Switzer-Bold;
+  } 
+
+  @media only screen and (min-width:1200px) and (max-width:1399px){
+    .acheivername1{
+      font-size:16px;
+    }
+  }
+
+
+  .subhead{
+
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    text-align: center;
+    font-family:Switzer-Bold;
+   
+  }
+
+
+  
+
+.mainshead{
+  font-size:16px;
+  line-height:24px;
+  letter-spacing:0;
+  text-align: center;
+  font-family:Switzer-Bold;
+  color:#020076f2;
+}
+
+      .toppersupsc
+{
+  border:2px solid #d8c657;
+  width: 142px;
+  border-radius: 100px;
+  margin: auto;
+}
+.toppersupsc img
+{
+  border-radius: 100%;
+  width: 140px;
+  height: 142px;
+}
+.medalicon
+{
+  background: url("./../../public/assets/images/medal.png") no-repeat center center;
+  background-size: contain;
+  width: 29px;
+  height: 32px;
+  display: block;
+  margin: -3px auto 9px auto;
+}
+
+.acheivertitle{
+  font-size:26px;
+  line-height:24px;
+  letter-spacing:0;
+  font-family:Switzer-Bold;
+}
+
+.more{
+  font-size:20px;
+  line-height:24px;
+  letter-spacing:0;
+  font-family:Switzer-Medium;
+  color:#f00a0a;
+  
+
+}

@@ -1,0 +1,18 @@
+{
+    "studentId": "SIAAN2300013",
+    "fatherName": "Jeeva",
+    "motherName": "Sumathi",
+    "fatherOccupation": "Tailr",
+    "motherOccupation": "House Wife",
+    "fatherPhoneNumber": 8989562356,
+    "motherPhoneNumber": 9696363652,
+    "address": "No:01 SRT street",
+    "state": "Tamil Nadu",
+    "country": "Indian",
+    "city": "Chennai",
+    "pinCode": "600123",
+    "ugcollege": "Kings Engineering College",
+    "pgdegree": "M.tech",
+    "pgcollege": "Kings Engineering College",
+    "ugdegree": "B.tech"
+}

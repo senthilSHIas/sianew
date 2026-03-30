@@ -1,0 +1,178 @@
+.pagemaintitle{
+    font-family:Switzer-Bold;
+    font-size:32px;
+    line-height:48px;
+    letter-spacing:0px;
+  }
+  @media only screen and (max-width:500px){
+    .pagemaintitle{
+    font-size:20px;
+    line-height:30px;
+  }
+  }
+  .sectiontitle{
+    font-family:Switzer-Bold;
+    font-size:28px;
+    line-height:48px;
+    letter-spacing:0px;
+  }
+  @media only screen and (max-width:500px){
+  .sectiontitle{
+    font-size:18px !important;
+    line-height:32px !important;
+  }
+  }
+  .acheivername2{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    font-family:Switzer-Bold;
+    color: #DB1B0D;
+  }
+
+  .acheivername{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    font-family:Switzer-Bold;
+  }
+  @media only screen and (max-width:500px){
+    .acheivername{
+      font-size:13px !important;
+      line-height:24px !important;
+    }
+    .acheivername2{
+      font-size:13px !important;
+      line-height:24px !important;
+    }
+    }
+  .acheiverrank{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+  }
+  @media only screen and (max-width:500px){
+    .acheiverrank{
+      font-size:13px !important;
+      line-height:24px !important;
+    }
+    }
+    .contactsubcontent {
+        font-family: Switzer-Medium;
+        letter-spacing: 0px;
+        color: #141C26;
+        opacity: 1;
+        font-size: 13px;
+    }
+    .mobilemaillinks {
+        text-decoration: none;
+        color: #141C26;
+    } 
+    .mobilemaillinks:hover {
+      text-decoration: none;
+      color: #141C26;
+  } 
+    .redunderline {
+        font-size: 16px !important;
+        line-height: 24px;
+        letter-spacing: 0px;
+        color: #DB1B0D;
+        text-decoration: underline !important;
+    }
+    .redunderline:hover {
+      color: black;
+      text-decoration: underline !important;
+  }
+      .checkboxcontent{
+        font-size:13px;
+        line-height:24px;
+        letter-spacing:0px;
+      }
+      @media only screen and (max-width:500px){
+        .checkboxcontent{
+          font-size:11px;
+        }
+      }
+      #invalidCheck2:checked {
+        background-color: #DB1B0D !important;
+        border: #fff !important;
+      }
+      /* normal button */
+    .normalbutton{
+    height:42px;
+    width:143px;
+    color:#fff;
+    border:none;
+    background:#DB1B0D;
+    border-radius:5px;
+    font-size:16px;
+    box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+    transition: box-shadow 0.3s ease;
+  }
+  @media only screen and (max-width:500px){
+    .normalbutton{
+    font-size:13px;
+  }
+  }
+
+  .normalbutton:hover,
+  .normalbutton:focus {
+    box-shadow: inset 0 -3.25em 0 0 rgb(174, 21, 10);
+  }
+.contactbox{
+    background:#fff;
+}
+@media only screen and (min-width:1400px){
+    .contactboxheight{
+       height: 340px;
+    }
+}
+@media only screen and (min-width:1200px) and (max-width:1399px){
+    .contactboxheight{
+        height:310px;
+    }
+}
+@media only screen and (min-width:992px) and (max-width:1199px){
+    .contactboxheight{
+        height:350px;
+    }
+}
+@media only screen and (min-width:768px) and (max-width:991px){
+    .contactboxheight{
+        height:310px;
+    }
+}
+@media only screen and (min-width:1024px){
+    .imgboxbelow{
+        margin-bottom:-5px;
+    }
+}
+.captcha div div {
+  width: auto !important;
+  height: auto !important;
+}
+@media screen and (max-width: 349px){
+  .captcha{
+  transform: scale(0.98);
+  transform-origin: 0 0;
+}
+}
+.img{
+  transition: transform .4s ease-out;
+}
+.img:hover{
+  transform: translateX(25px);
+  transition-duration: .5s;
+}
+
+.mobilemaillinks {
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-block;
+  
+}
+
+.mobilemaillinks:hover {
+  color: #c40000;
+}

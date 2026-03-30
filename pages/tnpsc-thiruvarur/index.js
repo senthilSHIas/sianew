@@ -1,0 +1,351 @@
+import React from 'react'
+import Image from "next/image";
+import Head from 'next/head';
+import styles from "../tnpsc-admissions/tnpsc-admissions.module.css";
+import Banner from "../../assets/images/Tnpsc/TNPSC-RESULT-Web-Banner-02-1-2025.jpg";
+import mbBanner from "../../assets/images/Tnpsc/TNPSC-RESULT-Mobile-Banner-021-2025.jpg";
+import Navbar from '../../components/Navbar/Navbar';
+import Footer from '../../components/Footer/Footer';
+import Interest from '../../components/might-be-interest';
+import Syllabus from '../tnpsc/pre-syllabus';
+import Pattern from '../tnpsc/pre-pattern';
+import Exam from "../tnpsc/pre-exam";
+import TNPSC_form from "../../components/Forms/tnpsc-admissions-forms";
+import TNPSC_course from "../tnpsc-admissions/course-detials";
+import TNPSC_test from "../tnpsc-admissions/test-series";
+import TNPSC_prelims from "../tnpsc-admissions/prelims";
+import Link from "next/link";
+import dynamic from 'next/dynamic';
+const BranchAddress = dynamic(()=>import("../../components/branch-address"));
+const About_TNPSC = () => {
+
+  const jsonLd ={
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "TNPSC Coaching Centre in Thiruvarur | Shankar IAS Academy",
+    "url": "https://www.shankariasacademy.com/tnpsc-thiruvarur/",
+    "Image":
+    "https://www.shankariasacademy.com/_next/static/media/TNPSC-Gr-I-II-Prelims-Coaching-Web-banner.b884fefb.webp",
+    "description": "Excel in TNPSC exams with best TNPSC Coaching Centre in Thiruvarur. Expert coaching, proven strategies. Enroll today for success in your TNPSC career!"
+  }
+
+  return (
+    <>
+
+        <Head>
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd,null, "\t") .replaceAll("],\n\t\"", "],\n\n\t\"") }} />
+            <meta charset="UTF-8" />
+            
+            <meta name="viewport" content="width=device-width, initial-scale=1" />
+            <meta name="robots" content="noodp,noydir" />
+            <meta name="robots" content="index,follow" />
+            <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+            <meta property="article:publisher" content="https://www.facebook.com/shankariasacademy" />
+            <meta property="article:modified_time" content="2024-01-25T05:43:44+00:00" />
+            <title>TNPSC Coaching Centre in Thiruvarur | Shankar IAS Academy</title>
+            <meta name="title" content="TNPSC Coaching Centre in Thiruvarur | Shankar IAS Academy" />
+            <meta name="description" content="Excel in TNPSC exams with best TNPSC Coaching Centre in Thiruvarur. Expert coaching, proven strategies. Enroll today for success in your TNPSC career!" />
+            <link rel="canonical" href="https://www.shankariasacademy.com/tnpsc-thiruvarur/" />
+            <meta property="og:locale" content="en_US" />
+            <meta property="og:type" content="article" />
+            <meta property="og:title" content="TNPSC Coaching Centre in Thiruvarur | Shankar IAS Academy" />
+            <meta property="og:description" content="Excel in TNPSC exams with best TNPSC Coaching Centre in Thiruvarur. Expert coaching, proven strategies. Enroll today for success in your TNPSC career!" />
+            <meta property="og:url" content="https://www.shankariasacademy.com/tnpsc-thiruvarur/" />
+            <meta property="og:site_name" content="Shankar IAS Academy" />
+            <meta name="twitter:card" content="summary_large_image" />
+            <meta name="twitter:site" content="@shankarias" />
+        </Head>
+
+      <Navbar title="tnpsc" />
+
+      <div className="container">
+        <div className="row">
+          <div className="col pt-3 pt-md-4">
+            <div
+              className={`${styles.tabscrollclass} nav nav-pills align-items-baseline`}
+            >
+              <Link href= '/tnpsc-admissions'>
+              <button
+                id={styles.tablinks}
+                className="nav-link py-2 px-0 me-4"
+                data-bs-toggle="pill"
+                data-bs-target="#centre-1"
+                type="button"
+                role="tab"
+                aria-controls="centre-1"
+                aria-selected="false"
+              >
+                Anna Nagar
+              </button>
+              </Link>
+
+              <Link href= 'tnpsc-adyar'>
+              <button
+                id={styles.tablinks}
+                className="nav-link py-2 px-0 me-4"
+                data-bs-toggle="pill"
+                data-bs-target="#centre-2"
+                type="button"
+                role="tab"
+                aria-controls="centre-2"
+                aria-selected="false"
+              >
+                Adyar
+              </button>
+              </Link>
+
+              <Link href= 'tnpsc-trichy'>
+              <button
+                id={styles.tablinks}
+                className="nav-link py-2 px-0 me-4"
+                data-bs-toggle="pill"
+                data-bs-target="#centre-3"
+                type="button"
+                role="tab"
+                aria-controls="centre-3"
+                aria-selected="false"
+              >
+                Trichy
+              </button>
+              </Link>
+
+              <Link href= 'tnpsc-salem'>
+              <button
+                id={styles.tablinks}
+                className="nav-link py-2 px-0 me-4"
+                data-bs-toggle="pill"
+                data-bs-target="#centre-4"
+                type="button"
+                role="tab"
+                aria-controls="centre-4"
+                aria-selected="false"
+              >
+                Salem
+              </button>
+              </Link>
+
+              <Link href= 'tnpsc-coimbatore'>
+              <button
+                id={styles.tablinks}
+                className="nav-link py-2 px-0 me-4"
+                data-bs-toggle="pill"
+                data-bs-target="#centre-5"
+                type="button"
+                role="tab"
+                aria-controls="centre-5"
+                aria-selected="false"
+              >
+                Coimbatore
+              </button>
+              </Link>
+
+              <Link href= 'tnpsc-madurai'>
+              <button
+                id={styles.tablinks}
+                className="nav-link py-2 px-0 me-4"
+                data-bs-toggle="pill"
+                data-bs-target="#centre-6"
+                type="button"
+                role="tab"
+                aria-controls="centre-6"
+                aria-selected="false"
+              >
+                Madurai
+              </button>
+              </Link>
+
+              <Link href= 'tnpsc-namakkal'>
+              <button
+                id={styles.tablinks}
+                className="nav-link py-2 px-0 me-4"
+                data-bs-toggle="pill"
+                data-bs-target="#centre-7"
+                type="button"
+                role="tab"
+                aria-controls="centre-7"
+                aria-selected="false"
+              >
+                Namakkal
+              </button>
+              </Link>
+
+              <Link href= 'tnpsc-thiruvarur'>
+              <button
+                id={styles.tablinks}
+                className="nav-link py-2 px-0 me-4 active"
+                data-bs-toggle="pill"
+                data-bs-target="#centre-8"
+                type="button"
+                role="tab"
+                aria-controls="centre-8"
+                aria-selected="true"
+              >
+                Thiruvarur
+              </button>
+              </Link>
+
+            </div>
+          </div>
+        </div>
+
+      <div className="container">
+          <h1 className={`${styles.pagemaintitle}`}>Admission TNPSC</h1>
+      </div>
+      </div>
+
+      {/* large screens */}
+      <div className="container pb-2">
+        <div className="row">
+          <div className="col d-none d-sm-block">
+            <Image src={Banner} className="img-fluid w-100" alt="Tnpsc Exam" title="Tnpsc Exam" />
+          </div>
+        </div>
+      </div>
+
+      {/* small screens */}
+      <div className="container pb-2">
+        <div className="row">
+          <div className="col d-block d-sm-none">
+            <Image src={mbBanner} className="img-fluid" alt="Tnpsc Exam" title="Tnpsc Exam" />
+          </div>
+        </div>
+      </div>
+
+      <div className="container pt-3">
+        <div className="row">
+          <div className="col">
+            <div
+              className={`${styles.tabscrollclass} nav nav-pills mb-3 align-items-baseline justify-content-lg-center`}
+            >
+              <Link href='#coursedetails'>
+                <button
+                  id={styles.tablinks}
+                  className="nav-link py-2 px-0 me-4 active"
+                  data-bs-toggle="pill"
+                  data-bs-target="#centre-1"
+                  type="button"
+                  role="tab"
+                  aria-controls="centre-1"
+                  aria-selected="true"
+                >
+                  Course Details
+                </button>
+              </Link>
+
+              <Link href='#testseries'>
+                <button
+                  id={styles.tablinks}
+                  className="nav-link py-2 px-0 me-4"
+                  data-bs-toggle="pill"
+                  data-bs-target="#centre-2"
+                  type="button"
+                  role="tab"
+                  aria-controls="centre-2"
+                  aria-selected="false"
+                >
+                  Test Series
+                </button>
+              </Link>
+
+              <Link href='#topperlist'>
+                <button
+                  id={styles.tablinks}
+                  className="nav-link py-2 px-0 me-4"
+                  data-bs-toggle="pill"
+                  data-bs-target="#centre-3"
+                  type="button"
+                  role="tab"
+                  aria-controls="centre-3"
+                  aria-selected="false"
+                >
+                 Topper List
+                </button>
+              </Link>
+
+              <Link href='#examcriteria'>
+                <button
+                  id={styles.tablinks}
+                  className="nav-link py-2 px-0 me-4"
+                  data-bs-toggle="pill"
+                  data-bs-target="#centre-4"
+                  type="button"
+                  role="tab"
+                  aria-controls="centre-4"
+                  aria-selected="false"
+                >
+                  Exam Criteria
+                </button>
+              </Link>
+
+              <Link href='#tnpsccentres'>
+                <button
+                  id={styles.tablinks}
+                  className="nav-link py-2 px-0 me-4"
+                  data-bs-toggle="pill"
+                  data-bs-target="#centre-5"
+                  type="button"
+                  role="tab"
+                  aria-controls="centre-5"
+                  aria-selected="false"
+                >
+                 Our Centres 
+                </button>
+              </Link>
+
+              <Link href='/tnpsc-demo-class-video'>
+                <button
+                  id={styles.tablinks}
+                  className="nav-link py-2 px-0 me-4"
+                  data-bs-toggle="pill"
+                  data-bs-target="#centre-6"
+                  type="button"
+                  role="tab"
+                  aria-controls="centre-6"
+                  aria-selected="false"
+                >
+                  TNPSC Demo Classes
+                </button>
+              </Link>
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <TNPSC_form />
+      <TNPSC_course />
+      <TNPSC_test />
+      <TNPSC_prelims />
+
+      <div className='container'>
+        <div className='row pt-3'>
+          <div className='col'>
+            <Pattern />
+          </div>
+        </div>
+      </div>
+      <div className='container'>
+        <div className='row pt-4'>
+          <div className='col'>
+            <Syllabus />
+          </div>
+        </div>
+      </div>
+      <div className='container-fluid' style={{ backgroundColor: "#F4F6F8" }}>
+        <div className='row pt-4'>
+          <div className='col'>
+            <Exam />
+          </div>
+        </div>
+
+      </div>
+
+      <BranchAddress />
+      <Interest />
+      <Footer />
+    </>
+  )
+}
+
+export default About_TNPSC;

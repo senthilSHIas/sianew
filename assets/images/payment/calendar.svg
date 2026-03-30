@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13.444" height="15" viewBox="0 0 13.444 15">
+  <g id="calendar" transform="translate(-567.5 -288.5)">
+    <rect id="Rectangle_1513" data-name="Rectangle 1513" width="12.444" height="12.444" rx="2" transform="translate(568 290.556)" fill="none" stroke="#1b1922" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+    <line id="Line_134" data-name="Line 134" y2="3.111" transform="translate(577.333 289)" fill="none" stroke="#1b1922" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+    <line id="Line_135" data-name="Line 135" y2="3.111" transform="translate(571.111 289)" fill="none" stroke="#1b1922" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+    <line id="Line_136" data-name="Line 136" x2="12.444" transform="translate(568 295.222)" fill="none" stroke="#1b1922" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  </g>
+</svg>

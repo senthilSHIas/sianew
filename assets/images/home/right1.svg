@@ -1,0 +1,6 @@
+<svg id="right_arrow" data-name="right arrow" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <path id="Path_1276" data-name="Path 1276" d="M0,0H48V48H0Z" fill="none"/>
+  <line id="Line_55" data-name="Line 55" x2="28" transform="translate(10 24)" fill="none" stroke="#141c26" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  <line id="Line_56" data-name="Line 56" y1="8" x2="8" transform="translate(30 24)" fill="none" stroke="#141c26" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  <line id="Line_57" data-name="Line 57" x2="8" y2="8" transform="translate(30 16)" fill="none" stroke="#141c26" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+</svg>

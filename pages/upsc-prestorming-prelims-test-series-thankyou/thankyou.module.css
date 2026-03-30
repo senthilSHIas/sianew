@@ -1,0 +1,70 @@
+.thankspara{
+    font-family: Switzer-Bold;
+    text-align: center;
+    font-size: 32px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    color: #141C26;
+    opacity: 1;
+}
+.normalbutton{
+    height:42px;
+    width:143px;
+    color:#FFFFFF;
+    border:none;
+    background:#DB1B0D;
+    border-radius:5px;
+    font-size:16px;
+    box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+    transition: box-shadow 0.3s ease;
+}
+
+.normalbutton:hover,
+.normalbutton:focus{
+    box-shadow: inset 0 -3.25em 0 0 rgb(174, 21, 10);
+  }
+
+.thankssubpara{
+    font-family: Switzer-Medium;
+    text-align: center;
+    font-size: 16px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: #141C26;
+    opacity: 1;
+}
+
+@media only screen and (max-width:500px){
+    .thankspara{
+        font-size:20px;
+        line-height:30px;
+    }
+    .normalbutton{
+        font-size:13px;
+    }
+    .thankssubpara{
+        font-size:12px;
+        line-height:16px;
+    }
+}
+
+.aboutparagraph3{
+    font-size: 20px !important;
+font-family: Switzer-Bold;
+text-align: center;
+letter-spacing: 0;
+line-height: 24px;
+
+color:#141C26;
+
+border-radius: 5px;
+    }
+
+    .program{
+        color: #DB1B0D !important;
+  text-decoration: none !important;
+}
+.program:hover{
+  color: #141C26 !important;
+  text-decoration: underline !important;
+}

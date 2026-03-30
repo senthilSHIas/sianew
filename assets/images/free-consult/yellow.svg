@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378" height="216" viewBox="0 0 378 216">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_18753" data-name="Rectangle 18753" width="378" height="216" transform="translate(531 227)" fill="#fffbd4"/>
+    </clipPath>
+  </defs>
+  <g id="yellow" transform="translate(-531 -227)" clip-path="url(#clip-path)">
+    <rect id="Rectangle_18751" data-name="Rectangle 18751" width="378" height="216" transform="translate(531 227)" fill="#fffbd4"/>
+    <circle id="Ellipse_90" data-name="Ellipse 90" cx="171" cy="171" r="171" transform="translate(549 174)" fill="#fffbd4" style="mix-blend-mode: multiply;isolation: isolate"/>
+    <circle id="Ellipse_91" data-name="Ellipse 91" cx="108" cy="108" r="108" transform="translate(612 237)" fill="#fffbd4" style="mix-blend-mode: multiply;isolation: isolate"/>
+  </g>
+</svg>

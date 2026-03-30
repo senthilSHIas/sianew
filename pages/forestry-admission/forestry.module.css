@@ -1,0 +1,236 @@
+.pagemaintitle{
+    font-family:Switzer-Bold;
+    font-size:32px;
+    line-height:48px;
+    letter-spacing:0px;
+}
+.sectiontitle{
+    font-family:Switzer-Bold;
+    font-size:28px;
+    line-height:48px;
+    letter-spacing:0px;
+}
+.sectionsubtitle{
+    font-size:21px;
+    line-height:36px;
+    letter-spacing:0px;
+    font-family: Switzer-Medium !important;
+}
+.normalbutton{
+    height:42px;
+    width:143px;
+    color:#fff;
+    border:none;
+    background:#DB1B0D;
+    border-radius:5px;
+    font-size:16px;
+    box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+    transition: box-shadow 0.3s ease;
+}
+.normalbutton:hover,
+.normalbutton:focus {
+  box-shadow: inset 0 -3.25em 0 0 rgb(174, 21, 10);
+}
+.acheiverrank{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+}
+.acheivername{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    font-family:Switzer-Bold;
+}
+.acheivergreyrank{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    color:#7E8FA2;
+}
+.dot{
+  font-family: Switzer-Bold;
+  color: #DB1B0D;
+  font-size: 32px;
+  vertical-align: -webkit-baseline-middle !important;
+  vertical-align: -moz-middle-with-baseline !important;
+  line-height: 6px;
+}
+.classesborder{
+    border: 1px solid #D9DFE6;
+    opacity:1;
+}
+.tablepara{
+  font-size: 16px;
+  font-family: Switzer-Medium !important;
+  text-align: left;
+  letter-spacing: 0;
+  line-height: 24px;
+  color:#141C26;
+  white-space: nowrap;
+}
+.paybill{
+  font-size: 16px;
+  font-family: Switzer-Medium;
+  text-align: left;
+  letter-spacing: 0;
+  line-height: 24px;
+  color: #DB1B0D;
+  text-decoration: 1px solid underline !important;
+  white-space: nowrap;
+}
+.paybill:hover{
+  color: black !important;
+}
+.tablescroll{
+  overflow-x: auto !important;
+  display: block !important;
+}
+.tableheading{
+  font-size: 17px;
+  font-family: Switzer-Bold;
+  text-align: left;
+  letter-spacing: 0;
+  line-height: 32px;
+  color: #141c26 !important;
+}
+#bgcolor{
+background-color: #818C98;
+opacity: 1;
+}
+.content{
+  font-size: 16px;
+  letter-spacing: 0px;
+  line-height:32px;
+  color:#141C26;
+  font-family: Switzer-Medium;
+}
+.paybill{
+  font-size: 16px;
+  font-family: Switzer-Medium;
+  text-align: left;
+  letter-spacing: 0;
+  line-height: 24px;
+  color: #DB1B0D;
+  text-decoration: 1px solid underline !important;
+  white-space: nowrap;
+}
+.paybill:hover{
+  color: black !important;
+}
+@media only screen and (max-width:500px){
+    .sectiontitle{
+        font-size:18px !important;
+        line-height:32px !important;
+    }
+    .acheiverrank{
+        font-size:13px !important;
+        line-height:24px !important;
+    }
+    .normalbutton{
+        font-size:13px;
+    }
+    .acheivername{
+        font-size:13px !important;
+        line-height:24px !important;
+    }
+    .sectionsubtitle{
+        font-size:16px !important;
+        line-height:30px !important;
+    }
+    .pagemaintitle{
+        font-size:20px;
+        line-height:30px;
+    }
+    .acheivergreyrank{
+        font-size:13px !important;
+        line-height:24px;
+        letter-spacing:0;
+    }
+    .tablepara{
+      font-size: 13px !important;
+      line-height:20px !important;
+    } 
+    .tableheading{
+        font-size: 13px !important;
+        line-height:18px !important;
+    }
+    .paybill{
+      font-size: 13px !important;
+      line-height:18px !important; 
+    }
+    .content{
+      font-size: 13px;
+      line-height:24px;
+    }
+    #acheiverrankspecial{
+      line-height:24px !important;
+    }
+    .sectionredtitle{
+    font-size:18px !important;
+    }
+    .aboutparagraph1{
+    font-size: 13px !important;
+    }
+}
+.ulliclass{
+  padding-left: 11px;
+}    
+.ulclass { 
+  list-style: none; 
+}
+.ullispan{
+  top: -5px;
+  position: relative;
+}
+@media only screen and (min-width:577px){
+  .ullispan{
+    top: -6px;
+    left:10px;
+    right:10px;
+  }
+}
+@media only screen and (max-width:576px){
+  .ulclass li::before {
+    position: relative;
+    right: 4px !important;
+  }
+}    
+.ulclass li::before {
+  content: "*";
+  color:#DB1B0D;
+  font-size:32px;
+  vertical-align: top;
+  font-family: Switzer-Bold;
+  margin-left: -13px;
+}
+#acheiverrankspecial{
+  line-height:32px ;
+}   
+@media only screen and (min-width:1200px) and (max-width:1400px){
+  #mediacontent{
+    font-size:15px !important;
+  }
+
+
+
+}
+
+/* mobilebview */
+.mbtableheading {
+  font-size: 13px;
+  font-family: Switzer-Bold;
+  text-align: left;
+  letter-spacing: 0;
+  line-height: 32px;
+  color: #141c26;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  .normalbutton{
+    height: 42px;
+    width: 102px;
+  }
+
+}

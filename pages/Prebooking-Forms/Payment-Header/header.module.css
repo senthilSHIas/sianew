@@ -1,0 +1,28 @@
+.sectionbg{
+    background: #141C26 0% 0% no-repeat padding-box;
+    box-shadow: 0px 1px 0px #D9DFE6;
+    opacity: 1;
+}
+.headertitle{
+    color:#fff;
+    font-size:21px;
+    font-family: Satoshi-Bold;
+}
+@media only screen and (max-width:500px){
+    .headertitle{
+        font-size: 15px;
+    }
+}
+.closesection{
+    font-size:13px;
+    color:#fff;
+    letter-spacing:0px;
+    line-height:17px;
+    padding-top: 6px;
+    font-family: Satoshi-Medium;
+}
+@media only screen and (max-width:500px){
+    .closesection{
+        font-size: 10px;
+    }
+}

@@ -1,0 +1,208 @@
+.pagemaintitle {
+  font-family: Switzer-Bold;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 0px;
+}
+
+@media only screen and (max-width:500px){
+  .pagemaintitle {
+    font-size: 20px;
+    line-height: 30px;
+  }
+  .redunderline {
+    font-size: 13px;
+  }
+  .tableheading {
+    font-size: 13px !important;
+    line-height: 18px !important;
+  }
+  .tablepara {
+    font-size: 13px !important;
+    line-height: 20px !important;
+  }
+  .normalbutton {
+    font-size: 13px;
+  }
+  .tabletitle{
+    font-size: 13px !important;
+}
+
+  .paybill{
+      font-size: 13px !important;
+      line-height:18px !important;
+    }
+
+    .sectiontitle{
+      font-size:18px !important;
+      line-height:32px !important;
+    }
+}
+
+.sectiontitle{
+  font-family:Switzer-Bold;
+  font-size:26px;
+  line-height:48px;
+  letter-spacing:0px;
+}
+
+
+.redunderline {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  color: #db1b0d;
+}
+.redunderlinealink {
+  color: #db1b0d;
+  text-decoration: underline !important;
+}
+.redunderlinealink:hover {
+  color: black;
+}
+.redunderline:hover {
+  color: black;
+}
+
+.tablescroll {
+  overflow-x: auto !important;
+  display: block !important;
+}
+.table {
+  background-color: #818c98 !important;
+}
+
+.tableheading {
+  font-size: 16px;
+  font-family: Switzer-Bold;
+  text-align: left;
+  letter-spacing: 0;
+  line-height: 32px;
+  color: #ffffff;
+}
+.tablepara {
+  font-size: 16px;
+  font-family: Switzer-Medium !important;
+  text-align: left;
+  letter-spacing: 0;
+  line-height: 24px;
+  color: #141c26;
+  white-space: nowrap;
+}
+.normalbutton {
+  height: 37px;
+  width: 110px;
+  color: #fff;
+  border: none;
+  background: #db1b0d;
+  border-radius: 5px;
+  font-size: 16px;
+  box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+  transition: box-shadow 0.3s ease;
+  
+}
+.normalbutton:hover,
+.normalbutton:focus {
+  box-shadow: inset 0 -3.25em 0 0 rgb(174, 21, 10);
+}
+.tabletitle{
+    font-size: 16px;
+    font-family: Switzer-Medium !important;
+    letter-spacing: 0;
+    line-height: 24px;
+    color:white;
+    text-align: center;
+}
+.paybill{
+  font-size: 16px;
+  font-family: Switzer-Medium;
+  text-align: left;
+  letter-spacing: 0;
+  line-height: 24px;
+  color: #DB1B0D;
+  text-decoration: 1px solid underline !important;
+  white-space: nowrap;
+}
+
+.paybill:hover{
+  color: black !important;
+}
+/* mobilebview */
+.mbtableheading {
+  font-size: 13px;
+  font-family: Switzer-Bold;
+  text-align: left;
+  letter-spacing: 0;
+  line-height: 32px;
+  color: #141c26;
+}
+
+.title{
+  background-color: #001e62;
+  margin: -10px;
+  padding: 5px;
+
+}
+
+.title1{
+  font-size: 16px;
+  font-family: Switzer-Medium !important;
+  letter-spacing: 0;
+ 
+  color: #fff;
+  text-align: center;
+}
+
+.tableheading{
+  font-size: 16px;
+  font-family: Switzer-Bold;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 32px;
+  color: #f81a1a;
+  background: #F4F6F8;
+  padding: 10px;
+}
+
+.tabvalue{
+  color: #f81a1a;
+}
+
+.classacheiverrank{
+  font-size: 16px;
+  text-align: center;
+  font-family: Switzer-Medium;
+  line-height: 32px;
+  color: #141C26;
+ 
+}
+
+
+@media only screen and (max-width:500px){
+  .pagemaintitle{
+    font-size:18px;
+    line-height:30px;
+  }
+  .redunderline{
+      font-size:13px;
+  }
+  .tableheading{
+      font-size: 13px !important;
+      line-height:18px !important;
+  }
+}
+
+@media only screen and (max-width:991px){
+  .imagee{
+    margin-top: 115px;
+  }
+  .facultyborder3{
+    background: #F4F6F8;
+   
+    }
+
+    .facultyborder4{
+      background: #d9dfe6;
+     
+      }
+}

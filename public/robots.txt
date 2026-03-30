@@ -1,0 +1,13 @@
+# Block all crawlers for /accounts
+User-agent: *
+Disallow: /accounts
+Disallow: /pdf/upsc-mains-test-series-2023/
+Disallow:/pdf/upsc-mains-test-series-2023/Optional-test-series/
+
+
+# Allow all crawlers
+User-agent: *
+Allow: /
+Allow: /logo.png
+
+Sitemap: https://www.shankariasacademy.com/sitemap.xml

@@ -1,0 +1,193 @@
+.pagemaintitle{
+    font-family:Switzer-Bold;
+    font-size:32px;
+    line-height:48px;
+    letter-spacing:0px;
+}
+.sectiontitle{
+    font-family:Switzer-Bold;
+    font-size:28px;
+    line-height:48px;
+    letter-spacing:0px;
+}
+.sectionsubtitle{
+    font-size:21px;
+    line-height:36px;
+    letter-spacing:0px;
+}
+.normalbutton{
+    height:35px;
+    width:100px;
+    color:#fff;
+    border:none;
+    background:#DB1B0D;
+    border-radius:5px;
+    font-size:14px;
+    box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+    transition: box-shadow 0.3s ease;
+}
+
+.dot{
+    font-family: Switzer-Bold;
+    color: #DB1B0D;
+    font-size: 32px;
+    vertical-align: -webkit-baseline-middle !important;
+    vertical-align: -moz-middle-with-baseline !important;
+    line-height: 6px;
+  }
+.normalbutton:hover,
+.normalbutton:focus,
+.normalbutton1:hover,
+.normalbutton1:focus{
+  box-shadow: inset 0 -3.25em 0 0 rgb(174, 21, 10);
+}
+.sectionredtitle{
+    font-family:Switzer-Bold;
+    font-size:28px;
+    line-height:24px;
+    letter-spacing:0px;
+    color:#DB1B0D;
+}
+.acheivergreyrank{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    color:#7E8FA2;
+}
+.acheivername{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    font-family:Switzer-Bold;
+}
+.admissiongreencontent{
+    font-size:12px;
+    line-height:24px;
+    letter-spacing:0;
+    color: #67B03D;
+}
+.facultyborder3{
+    background: #F4F6F8;
+}
+.classesborder{
+    border: 1px solid #D9DFE6;
+    opacity:1;
+}
+@media only screen and (max-width:500px){
+.pagemaintitle{
+    font-size:20px;
+    line-height:30px;
+}
+.sectiontitle{
+    font-size:18px !important;
+    line-height:32px !important;
+}
+.normalbutton{
+    font-size:13px;
+}
+.sectionredtitle{
+    font-size:18px !important;
+}
+.sectionsubtitle{
+    font-size:16px !important;
+    line-height:30px !important;
+}
+.acheivergreyrank{
+    font-size:13px !important;
+    line-height:24px;
+    letter-spacing:0;
+}
+.acheivername{
+    font-size:13px !important;
+    line-height:24px !important;
+}
+.tablepara{
+    font-size: 13px !important;
+    line-height:20px !important;
+  }
+  .paybill{
+    font-size: 13px !important;
+    line-height:18px !important;
+  }
+  .tableheading{
+    font-size: 13px !important;
+    line-height:18px !important;
+}
+.normalbutton1{
+    font-size: 13px !important;
+    line-height: 18px !important;
+}
+}
+
+.tablepara{
+    font-size: 16px;
+    font-family: Switzer-Medium !important;
+    text-align: left;
+    letter-spacing: 0;
+    line-height: 24px;
+    color:#141C26;
+    white-space: nowrap;
+  }
+
+  .tablepara1{
+    font-size: 16px;
+    font-family: Switzer-Medium !important;
+    text-align: left;
+    letter-spacing: 0;
+    
+    color:#141C26;
+    white-space: nowrap;
+
+  }
+  .paybill{
+    font-size: 16px;
+    font-family: Switzer-Medium;
+    text-align: left;
+    letter-spacing: 0;
+    line-height: 24px;
+    color: #DB1B0D;
+    
+    white-space: nowrap;
+  }
+   .paybill:hover{
+  color: black !important;
+}
+
+  .tablescroll{
+    overflow-x: auto !important;
+    display: block !important;
+  }
+
+  .tableheading{
+    font-size: 16px;
+    font-family: Switzer-Bold;
+    text-align: left;
+    letter-spacing: 0;
+    line-height: 32px;
+    color: #FFFFFF;
+  }
+  .normalbutton1{
+    font-family: Switzer-Medium;
+    font-size: 16px;
+    line-height: 24px;
+    height:42px;
+    width:275px;
+    color:#fff;
+    border:none;
+    background:#DB1B0D;
+    border-radius:0px;
+    font-size:16px;
+    box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+    transition: box-shadow 0.3s ease;
+  }
+  .sticky {
+    position: sticky;
+    top:0;
+    width: 100%;
+  }
+
+  .tablescroll{
+    overflow-y: auto !important;
+    display: block !important;
+    height: 600px; 
+  }

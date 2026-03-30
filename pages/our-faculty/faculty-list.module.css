@@ -1,0 +1,215 @@
+.pagemaintitle{
+    font-family:Switzer-Bold;
+    font-size:32px;
+    line-height:48px;
+    letter-spacing:0px;
+  }
+  @media only screen and (max-width:500px){
+    .pagemaintitle{
+    font-size:20px;
+    line-height:30px;
+  }
+  }
+  .sectiontitle{
+    font-family:Switzer-Bold;
+    font-size:28px;
+    line-height:48px;
+    letter-spacing:0px;
+  }
+  @media only screen and (max-width:500px){
+  .sectiontitle{
+    font-size:18px !important;
+    line-height:32px !important;
+  }
+  }
+  .acheivername{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+    font-family:Switzer-Bold;
+  }
+  @media only screen and (max-width:500px){
+    .acheivername{
+      font-size:13px !important;
+      line-height:24px !important;
+    }
+    }
+  .acheiverrank{
+    font-size:16px;
+    line-height:24px;
+    letter-spacing:0;
+  }
+  @media only screen and (max-width:500px){
+    .acheiverrank{
+      font-size:13px !important;
+      line-height:24px !important;
+    }
+    }
+    .checkboxcontent{
+      font-size:13px;
+      line-height:19px;
+      letter-spacing:0px;
+    }
+    @media only screen and (max-width:500px){
+      .checkboxcontent{
+        font-size:11px;
+      }
+    }
+    .redunderline{
+      font-size:16px;
+      line-height:24px;
+      letter-spacing:0px;
+      color:#DB1B0D;
+      text-decoration: underline;
+    }
+    @media only screen and (max-width:500px){
+      .redunderline{
+        font-size:13px;
+      }
+    }
+    .redunderlinealink{
+      color:#DB1B0D;
+    }
+    .redunderlinealink:hover{
+      color:black;
+    }
+    .redunderline:hover{
+      color:black;
+    }
+  .facultyborder1{
+    background: #FFF2F2;
+  }
+  .facultyborder2{
+    background: #FCEED1;
+  } 
+  .facultyborder3{
+    background: #F4F6F8;
+  }
+  @media only screen and (min-width:992px){
+    .facultyboxheight{
+        height:340px;
+    }
+}
+@media only screen and (min-width:768px) and (max-width:991px){
+    .facultyboxheight{
+        height:310px;
+    }
+}
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+  font-size:16px;
+  color:#141C26;
+  letter-spacing:0px;
+  line-height:19px;
+  border-radius: 2px !important;
+  transition: 0s;
+  background:#DB1B0D !important;
+  color: #FFFFFF !important;
+  padding: 5px !important;
+}
+#tablinks {
+color:#141C26; 
+}
+.nav-tabs .nav-link:focus, .nav-tabs .nav-link:hover {
+border:none;
+}
+.nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active {
+border:none;
+}
+#tabactive{
+border-bottom:none;
+}
+.tabscrollclass{
+display:flex;
+flex-wrap:nowrap;
+overflow:auto;
+white-space:nowrap;
+}
+.modalheaderborder{
+  border-bottom: none;
+}
+
+.img{
+  margin-left: auto;
+}
+.img:hover{
+	transform: translateX(8px);
+	transition: .3s ease-in-out;
+}
+.tabsection{
+  position: fixed;
+  background-color: white;
+  width: 100%;
+  z-index: 1;
+}
+.imagee{
+  margin-top: 180px;
+}
+@media only screen and (max-width:993px){
+  .imagee{
+    margin-top: 200px;
+  }
+}
+@media only screen and (max-width:769px){
+  .imagee{
+    margin-top: 190px;
+  }
+}
+@media only screen and (max-width:426px){
+  .imagee{
+    margin-top: 140px;
+  }
+}
+
+/* Outer 3D Ring */
+.outerRing {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(145deg, #cfd8e6, #ffffff);
+  box-shadow: 6px 6px 15px rgba(0,0,0,0.25), 
+              -6px -6px 15px rgba(255,255,255,0.9);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.outerRing:hover {
+  transform: scale(1.05);
+  box-shadow: 8px 8px 20px rgba(0,0,0,0.3), 
+              -8px -8px 20px rgba(255,255,255,1);
+}
+
+/* Inner Ring (crosses into image slightly) */
+.innerRing {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(145deg, #e8ebf0, #ffffff);
+  box-shadow: inset 3px 3px 8px rgba(0,0,0,0.15),
+              inset -3px -3px 8px rgba(255,255,255,0.8);
+}
+
+/* Image container */
+.facultyImage {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden; /* cut image into circle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.facultyImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

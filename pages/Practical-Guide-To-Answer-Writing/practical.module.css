@@ -1,0 +1,91 @@
+
+.pagemaintitle{
+  font-family:Switzer-Bold;
+  font-size:32px;
+  line-height:48px;
+  letter-spacing:0px;
+}
+@media only screen and (max-width:500px){
+
+.acheiverrank{
+font-size:13px !important;
+line-height:24px !important;
+}
+.pagemaintitle{
+    font-size:20px;
+    line-height:30px;
+  }
+.acheivername{
+font-size:13px !important;
+line-height:24px !important;
+}
+}
+.acheiverrank{
+font-size:16px;
+line-height:24px;
+letter-spacing:0;
+}
+
+
+.normalbutton{
+height:42px;
+width:143px;
+color:#fff;
+border:none;
+background:#DB1B0D;
+border-radius:5px;
+font-size:16px;
+box-shadow: inset 0 0 0 0 rgb(219, 27, 13);
+transition: box-shadow 0.3s ease;
+}
+
+.normalbutton:hover,
+.normalbutton:focus {
+  box-shadow: inset 0 -3.25em 0 0 rgb(174, 21, 10);
+}
+
+/* form styles */
+.contactheader{
+  font-size: 28px;
+  font-family: Switzer-Bold;
+  line-height: 42px;
+  letter-spacing: 0px;
+  color: #141C26;
+  opacity: 1;
+}
+#invalidCheck2:checked {
+  background-color: #DB1B0D !important;
+  border: #fff !important;
+}
+@media only screen and (max-width:500px){
+  .contactheader{    
+  font-size:18px !important;
+  line-height:12px !important;
+  }
+}
+.checkboxcontent{
+  font-size:13px;
+  line-height:24px;
+  letter-spacing:0px;
+}
+@media only screen and (max-width:500px){
+  .checkboxcontent{
+    font-size:11px;
+}
+}
+@media only screen and (min-width:1200px) and (max-width:1399px){     
+  .checkboxcontent{
+    font-size: 12px !important;
+  }
+  }
+.captcha div div {
+  width: auto !important;
+  height: auto !important;
+}
+@media screen and (max-width: 349px){
+  .captcha{
+  transform: scale(0.90);
+  transform-origin: 0 0;
+}
+}
+
